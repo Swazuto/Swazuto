@@ -1,4 +1,4 @@
-[![DevTier](https://devtier.com/Swazuto.png)](https://devtier.com/Swazuto)
+[![DevTier](https://dev-tier.vercel.app/Swazuto.png)](https://dev-tier.vercel.app/Swazuto)
 
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Swazuto&theme=dracula" alt="Swazuto" height="100%"/>
 
