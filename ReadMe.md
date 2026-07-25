@@ -1,4 +1,4 @@
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Swazuto&show_icons=true&theme=tokyonight)
+[![DevTier](https://devtier.com/Swazuto.png)](https://devtier.com/Swazuto)
 
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Swazuto&theme=dracula" alt="Swazuto" height="100%"/>
 
